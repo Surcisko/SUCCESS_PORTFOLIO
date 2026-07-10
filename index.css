@@ -1,0 +1,169 @@
+/* @import url("https://googleapis.com"); */
+body {
+  margin: 0%;
+  padding: 0%;
+
+  justify-content: center;
+  font-family: "Times New Roman", Times, serif, sans-serif;
+  font-size: 20px;
+}
+
+.profilePic {
+  border-radius: 50%;
+  height: 28rem;
+  width: 27rem;
+  /* display: block;
+  margin: auto; */
+}
+
+.firstbg {
+  background-image: url(./img/jeremy-bishop-G9i_plbfDgk-unsplash.jpg);
+  color: white;
+  padding: 50px;
+}
+
+.icon {
+  text-align: start;
+  /* padding: 10px; */
+}
+
+.subSection {
+  border-bottom: 2px solid grey;
+  text-align: start;
+}
+
+.copyright {
+  border-top: 2px solid grey;
+  text-align: center;
+}
+
+.skill {
+  padding-bottom: 50px;
+}
+
+.career {
+  text-align: center;
+}
+
+.definition {
+  padding: 2rem;
+  /* border: 3px solid white; */
+  max-width: 500px;
+  max-height: 500px;
+}
+
+.profile {
+  display: flex;
+  flex-direction: row;
+  /* border: 2px solid red; */
+  align-items: center;
+  /* width: 90rem; */
+  justify-content: center;
+  text-align: center;
+  gap: 40px;
+}
+
+.firstSection {
+  padding-bottom: 50px;
+}
+
+.secondSection {
+  display: flex;
+  flex-direction: row;
+  /* align-items: center; */
+  justify-content: space-around;
+  /* padding: 0px 250px; */
+  text-align: center;
+}
+
+.frame {
+  border: 2px solid sienna;
+  border-radius: 15%;
+  margin-bottom: 5px;
+  margin-left: 5px;
+  width: 101px;
+  height: 15px;
+  font-size: 18px;
+}
+
+.frame_ {
+  /* border: 2px solid sienna; */
+  border-radius: 15%;
+  margin-bottom: 5px;
+  margin-left: 5px;
+  background-color: rgb(230, 79, 99);
+  width: fit-content;
+  height: 20px;
+  padding: 5px;
+  text-align: center;
+}
+
+.frame_2 {
+  /* border: 2px solid sienna; */
+  border-radius: 15%;
+  margin-bottom: 5px;
+  margin-left: 5px;
+  background-color: rgb(97, 208, 216);
+  width: fit-content;
+  height: 20px;
+  padding: 5px;
+  text-align: center;
+}
+
+.frame_3 {
+  /* border: 2px solid sienna; */
+  border-radius: 15%;
+  margin-bottom: 5px;
+  margin-left: 5px;
+  background-color: rgb(230, 213, 67);
+  width: fit-content;
+  height: 20px;
+  padding: 5px;
+  text-align: center;
+}
+
+.frame_4 {
+  /* border: 2px solid sienna; */
+  border-radius: 15%;
+  margin-bottom: 5px;
+  margin-left: 5px;
+  background-color: rgb(230, 140, 67);
+  width: fit-content;
+  height: 20px;
+  padding: 5px;
+  text-align: center;
+}
+
+ul {
+  list-style-type: none;
+}
+
+.list {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 5px;
+}
+
+li {
+  padding: 20px;
+}
+
+.secondbg {
+  padding-top: 10px;
+  padding: 50px;
+}
+
+.classification {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.frame2 {
+  background-color: rgb(224, 222, 222);
+  border-radius: 1rem;
+  padding: 1rem;
+  margin-top: 2rem;
+}
